@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turuncu: #E87A1E;
+  --color-turuncu-koyu: #C45A0B;
+  --color-turuncu-acik: #F4A94D;
+  --color-arkaplan: #1A1A1A;
+  --color-kart: #222222;
+  --color-kart-aktif: #2A1E14;
+  --color-cerceve: #333333;
+  --font-bebas: 'Bebas Neue', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #1A1A1A;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input {
+  font-size: 16px !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+.glass-card {
+  background: rgba(30, 30, 30, 0.95);
+  border: 1px solid rgba(232, 122, 30, 0.15);
+  border-radius: 1.5rem;
+  backdrop-filter: blur(12px);
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(232, 122, 30, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(232, 122, 30, 0.7); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+@keyframes border-pulse {
+  0%, 100% { border-color: rgba(232, 122, 30, 0.4); }
+  50% { border-color: rgba(232, 122, 30, 0.8); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.1; transform: scale(0.5); }
+  50% { opacity: 0.4; transform: scale(1.5); }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(100px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes confettiFall {
+  from { top: -5%; opacity: 1; transform: rotate(0deg); }
+  to { top: 110%; opacity: 0; transform: rotate(720deg); }
+}
